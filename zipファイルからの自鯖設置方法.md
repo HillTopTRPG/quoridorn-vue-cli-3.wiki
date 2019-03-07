@@ -1,7 +1,7 @@
 ### サポート対象
 |ブラウザ|Windows|Mac|OTHER|
 ----|----|----|----
-|Google Chrome|◎|◎|△|
+|Google Chrome<br>([download](https://www.google.co.jp/chrome/?brand=CHBD&gclid=Cj0KCQiAn4PkBRCDARIsAGHmH3dDacecb4xSX16H2h5uFNMXxUn-1nbB4JXL9wO2mFQydJpIucCHSFQaAjC_EALw_wcB&gclsrc=aw.ds))|◎|◎|△|
 |FireFox|○|○|△|
 |Safari|△|○|△|
 |InternetExplorer|×|×|×|
