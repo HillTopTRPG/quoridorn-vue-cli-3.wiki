@@ -34,19 +34,20 @@
 1. http://ドメイン/quoridorn/ でアクセスできたら完成！
 
 ### お困りですか？
-ブラウザは「Google Chrome」([ダウンロード](https://www.google.co.jp/chrome/?brand=CHBD&gclid=Cj0KCQiAn4PkBRCDARIsAGHmH3dDacecb4xSX16H2h5uFNMXxUn-1nbB4JXL9wO2mFQydJpIucCHSFQaAjC_EALw_wcB&gclsrc=aw.ds))を使って、再度試してみてください。
-それでもダメであれば以下の情報を添えて、Twitterで開発者にダイレクトメッセージを送り付けてください。
+以下の情報を添えて、Twitterで開発者にダイレクトメッセージを送り付けてください。
+```
 * ご利用OS<br>
-  ※ Windows, Mac, Linux程度で良いです<br>
+  ※ Windows, Mac, Linux程度で良いです
   ※ サポート対象はWindow, Macですが相談は受けます
-* ご利用ブラウザ<br>
+* ご利用ブラウザ
   ※ これ大事
-* 問題のURL<br>
-  ※ 開発者側でもアクセスしてみて、ブラウザに出力されるエラーログを確認したいです<br>
+* 問題のURL
+  ※ 開発者側でもアクセスしてみて、ブラウザに出力されるエラーログを確認したいです
   ※ もしURLを知らせたくない場合はGoogle　Chromeをお使いの上、以下の手順でエラーログを取得して教えてください
-    * Windowsの場合<br>
-      「F12」を押下
-    * Macの場合<br>
-      「option + command + i」を押下
-    * 赤い字がエラーログです。<br>
-      カラフルに装飾された文字は正常なログなので、「動くように設置をする」目的の上では無視して良いです。
+    ○ Windowsの場合
+      → 「F12」を押下
+    ○ Macの場合
+      → 「option + command + i」を押下
+    赤い字がエラーログです。
+    カラフルに装飾された文字は正常なログなので、「動くように設置をする」目的の上では無視して良いです。
+```
