@@ -17,19 +17,19 @@
 1. http://ドメイン/quoridorn/ でアクセスできたら完成！
 
 ### お困りですか？
-* OSは何をお使いでしょうか
-  * QuoridornはWindows, macOS(Mac)を想定しています
-  * Linuxで動かした有志の存在は確認していますが、開発者が持っていない環境のためサポート対象外です
-* ブラウザは何をお使いでしょうか
-  * 仕様上はChrome, FireFox, Safariに対応する予定ですが、ベータ版は開発途上のため、Chrome以外では動作保証できていません
-  * 問題が発生している場合はChromeを使ってみてください
-* 問題が発生しているURLを教えてください
-  * ブラウザに出力されているログを確認できれば原因が特定できる可能性があります
-  * TwitterのDMで良いので、URLを送りつけてください（ID:HillTop_TRPG）
-  * もしURLを開発者に知らせたくない場合は、以下の手順でログを確認し、内容を送り付けてください
+ブラウザは「Google Chrome」([ダウンロード](https://www.google.co.jp/chrome/?brand=CHBD&gclid=Cj0KCQiAn4PkBRCDARIsAGHmH3dDacecb4xSX16H2h5uFNMXxUn-1nbB4JXL9wO2mFQydJpIucCHSFQaAjC_EALw_wcB&gclsrc=aw.ds))を使って、再度試してみてください。
+それでもダメであれば以下の情報を添えて、Twitterで開発者にダイレクトメッセージを送り付けてください。
+* ご利用OS<br>
+  ※ Windows, Mac, Linux程度で良いです<br>
+  ※ サポート対象はWindow, Macですが相談は受けます
+* ご利用ブラウザ<br>
+  ※ これ大事
+* 問題のURL<br>
+  ※ 開発者側でもアクセスしてみて、ブラウザに出力されるエラーログを確認したいです<br>
+  ※ もしURLを知らせたくない場合はGoogle　Chromeをお使いの上、以下の手順でエラーログを取得して教えてください
     * Windowsの場合<br>
       「F12」を押下
     * Macの場合<br>
       「option + command + i」を押下
-  * 赤い字がエラーログです。<br>
+    * 赤い字がエラーログです。<br>
       カラフルに装飾された文字は正常なログなので、「動くように設置をする」目的の上では無視して良いです。
