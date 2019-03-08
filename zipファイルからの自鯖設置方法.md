@@ -1,12 +1,12 @@
 ### サポート対象
-|ブラウザ|Windows|Mac|OTHER|
-----|----|----|----
-|Google Chrome<br>([download](https://www.google.co.jp/chrome/?brand=CHBD&gclid=Cj0KCQiAn4PkBRCDARIsAGHmH3dDacecb4xSX16H2h5uFNMXxUn-1nbB4JXL9wO2mFQydJpIucCHSFQaAjC_EALw_wcB&gclsrc=aw.ds))|◎|◎|△|
-|FireFox|○|○|△|
-|Safari|△|○|△|
-|InternetExplorer|×|×|×|
-|Edge|×|×|×|
-|OTHER|△|△|△|
+|ブラウザ|Windows|Mac|Linux|Android|iOS|OTHER|
+----|:----:|:----:|:----:|:----:|:----:|:----:
+|Google Chrome<br>([download](https://www.google.co.jp/chrome/?brand=CHBD&gclid=Cj0KCQiAn4PkBRCDARIsAGHmH3dDacecb4xSX16H2h5uFNMXxUn-1nbB4JXL9wO2mFQydJpIucCHSFQaAjC_EALw_wcB&gclsrc=aw.ds))|◎|◎|△|△|△|△|
+|FireFox|○|○|△|△|△|△|
+|Safari|△|○|△|△|△|△|
+|InternetExplorer|×|×|×|×|×|×|
+|Edge|×|×|×|×|×|×|
+|OTHER|△|△|△|△|△|△|
 
 ◎：動作検証済み<br>
 ○：仕様上推奨環境ではあるが、β版では動作検証してない<br>
