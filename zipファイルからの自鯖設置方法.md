@@ -34,6 +34,12 @@
 1. http://ドメイン/quoridorn/ でアクセスできたら完成！
 
 ### ありがちなミス
+* SkyWayのAPIキーが反映できていない
+  * connect.yamlは　UTF-8　で記述するファイルです<br>
+    メモ帳などで編集すると異なる文字コードに変化してしまう可能性も。<br>
+    Windowsを使っている人はsakuraエディタ([ダウンロード](https://sakura-editor.github.io/download.html))をオススメします。
+  * FTPツール（FFFTP, FileZilla）でサーバ上のファイルを更新すると、反映させるのにコツが必要です<br>
+    慣れていない人はAPIキーを更新は自鯖にアップロードする前に行ってください
 * パスが誤ってる
   * 誤：Quoridorn（大文字が混じってる）
   * 誤：quoridon（スペルが…）
